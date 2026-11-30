@@ -32,3 +32,8 @@ System Run Pipeline: P2 -> P4 -> P3 -> P1
 
 ## Tech Stack
 * Python, PyTorch, Hugging Face Transformers, Sentence Transformers, scikit-learn
+
+## Setup and notes
+
+* [P2: Classifier and BM25](P2/README_P2.md) — how to run Parith's part, results, and how it connects to the pipeline.
+* [P4: Data preparation and candidate filter](P4/README_P4.md) — Philip's data setup and filtering notes.
