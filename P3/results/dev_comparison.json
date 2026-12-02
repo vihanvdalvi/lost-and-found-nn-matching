@@ -1,0 +1,2847 @@
+{
+  "split": "dev",
+  "corpus_size": 2034,
+  "queries": 12,
+  "text_field": "model_text",
+  "sbert_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sbert_embedding_dim": 384,
+  "sbert_index_ms": 10830.95,
+  "classifier_checkpoint_used": "C:\\Code\\vihandalvi\\CS539\\lost-and-found-nn-matching\\P2\\artifacts\\classifier",
+  "date_window_days": 14,
+  "inventory_sha256": "dfa8e3b27a6732b30f0d4ffca4d660640aa0a64b90d934b2b769dcb5687d97cd",
+  "pairs_sha256": "d8743cffdb15f610957962ee6fdcb799c1ea57719403b86d4eafac7724df3338",
+  "bm25": {
+    "metrics": {
+      "recall@3": 0.75,
+      "mrr": 0.5529058702971746,
+      "mrr@3": 0.5416666666666666,
+      "queries": 12,
+      "avg_latency_ms": 7.965
+    },
+    "results": [
+      {
+        "query_id": "query_5178019698da5acefbecc8cb",
+        "query_text": "I misplaced a black outerwear jacket.",
+        "relevant_item_id": "item_aea43a51cd671d67961c283c",
+        "relevant_rank": 2,
+        "latency_ms": 1.197,
+        "top3": [
+          {
+            "item_id": "item_4316463381a72706377be07d",
+            "score": 8.13377339228921
+          },
+          {
+            "item_id": "item_aea43a51cd671d67961c283c",
+            "score": 8.13377339228921
+          },
+          {
+            "item_id": "item_f4e6f18f7efe1b46939fae9e",
+            "score": 4.756682445931071
+          }
+        ]
+      },
+      {
+        "query_id": "query_5d32b3dcac5f4f1a72183807",
+        "query_text": "Looking for my pink small purse.",
+        "relevant_item_id": "item_a64b3861ce331def8da235aa",
+        "relevant_rank": 3,
+        "latency_ms": 1.175,
+        "top3": [
+          {
+            "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+            "score": 10.561102815809749
+          },
+          {
+            "item_id": "item_a5724fe2c70f70a4fb9be86f",
+            "score": 7.694482053239013
+          },
+          {
+            "item_id": "item_a64b3861ce331def8da235aa",
+            "score": 6.1519288500072165
+          }
+        ]
+      },
+      {
+        "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+        "query_text": "Has anyone found a blue rain umbrella?",
+        "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+        "relevant_rank": 1,
+        "latency_ms": 1.0,
+        "top3": [
+          {
+            "item_id": "item_224bd8b9e98f9c170110e238",
+            "score": 10.352186513435356
+          },
+          {
+            "item_id": "item_114ed53a04ba2de15fea0480",
+            "score": 5.118545454707228
+          },
+          {
+            "item_id": "item_2ec49dadf71581231539ecda",
+            "score": 5.118545454707228
+          }
+        ]
+      },
+      {
+        "query_id": "query_cc81898e6921edf33c2087ce",
+        "query_text": "I misplaced a black wristwatch.",
+        "relevant_item_id": "item_030fa48144bf98566db83f21",
+        "relevant_rank": 3,
+        "latency_ms": 3.183,
+        "top3": [
+          {
+            "item_id": "item_f4e6f18f7efe1b46939fae9e",
+            "score": 4.756682445931071
+          },
+          {
+            "item_id": "item_0237a2ea7776e2dcea36d1a3",
+            "score": 4.567740736481481
+          },
+          {
+            "item_id": "item_030fa48144bf98566db83f21",
+            "score": 4.567740736481481
+          }
+        ]
+      },
+      {
+        "query_id": "query_de644ca78fa579844f1ad9a6",
+        "query_text": "Looking for my black drink bottle.",
+        "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+        "relevant_rank": 1,
+        "latency_ms": 1.087,
+        "top3": [
+          {
+            "item_id": "item_123fccea50663f7ee333b1a4",
+            "score": 6.01672927275156
+          },
+          {
+            "item_id": "item_4900dd3b671a82fbc5619223",
+            "score": 6.01672927275156
+          },
+          {
+            "item_id": "item_581ce730d837b809b6c92b8d",
+            "score": 6.01672927275156
+          }
+        ]
+      },
+      {
+        "query_id": "query_9d1e86f19d69ccac6000c7d2",
+        "query_text": "Has anyone found a black carry bag?",
+        "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+        "relevant_rank": 45,
+        "latency_ms": 77.125,
+        "top3": [
+          {
+            "item_id": "item_2d20fdb05c3222661e9fe33a",
+            "score": 6.834678666703349
+          },
+          {
+            "item_id": "item_646ab237b5473a88c8f1d8ce",
+            "score": 6.834678666703349
+          },
+          {
+            "item_id": "item_d65d8a124eaec63284684c8c",
+            "score": 6.834678666703349
+          }
+        ]
+      },
+      {
+        "query_id": "query_b1019d3faf084f3a84c38692",
+        "query_text": "I misplaced a black food container.",
+        "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+        "relevant_rank": 46,
+        "latency_ms": 2.225,
+        "top3": [
+          {
+            "item_id": "item_1428725d7604d2f358df9839",
+            "score": 7.148130956153552
+          },
+          {
+            "item_id": "item_bf5f4ea6e4c168bdb489d22e",
+            "score": 6.122149418727278
+          },
+          {
+            "item_id": "item_1daf5c9c6adaea343b08377c",
+            "score": 5.381395330432797
+          }
+        ]
+      },
+      {
+        "query_id": "query_cfb79e6252e772270032e5d7",
+        "query_text": "Looking for my black protective helmet.",
+        "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+        "relevant_rank": 1,
+        "latency_ms": 1.825,
+        "top3": [
+          {
+            "item_id": "item_0ada15e36e71f6a3da6ec49c",
+            "score": 8.878817786261681
+          },
+          {
+            "item_id": "item_0c1dec51f29c1f49f5c0e690",
+            "score": 8.878817786261681
+          },
+          {
+            "item_id": "item_1bc9529060cb42af68b32803",
+            "score": 8.878817786261681
+          }
+        ]
+      },
+      {
+        "query_id": "query_232a60c7dadb516f23ce706f",
+        "query_text": "Has anyone found a red small purse?",
+        "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+        "relevant_rank": 3,
+        "latency_ms": 1.489,
+        "top3": [
+          {
+            "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+            "score": 10.561102815809749
+          },
+          {
+            "item_id": "item_0e7434916cccc7bec5b6571b",
+            "score": 7.148130956153552
+          },
+          {
+            "item_id": "item_ea53a1c58c491513b07f60ae",
+            "score": 5.854663823712497
+          }
+        ]
+      },
+      {
+        "query_id": "query_fb44a3bc35f71663f1d961de",
+        "query_text": "I misplaced a yellow wristwatch.",
+        "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+        "relevant_rank": 1,
+        "latency_ms": 1.295,
+        "top3": [
+          {
+            "item_id": "item_7d44d9ab747b7b56ef72b26f",
+            "score": 6.590081955492476
+          },
+          {
+            "item_id": "item_f4e6f18f7efe1b46939fae9e",
+            "score": 4.756682445931071
+          },
+          {
+            "item_id": "item_d5e0b857224c0777cfcc309f",
+            "score": 4.606534394784062
+          }
+        ]
+      },
+      {
+        "query_id": "query_8ae96b8634682a73e10ab331",
+        "query_text": "Looking for my red carry bag.",
+        "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+        "relevant_rank": 11,
+        "latency_ms": 2.932,
+        "top3": [
+          {
+            "item_id": "item_0e7434916cccc7bec5b6571b",
+            "score": 7.148130956153552
+          },
+          {
+            "item_id": "item_2d20fdb05c3222661e9fe33a",
+            "score": 6.834678666703349
+          },
+          {
+            "item_id": "item_646ab237b5473a88c8f1d8ce",
+            "score": 6.834678666703349
+          }
+        ]
+      },
+      {
+        "query_id": "query_ac96aa771971f4cc54c8b688",
+        "query_text": "Has anyone found a red protective helmet?",
+        "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+        "relevant_rank": 1,
+        "latency_ms": 1.041,
+        "top3": [
+          {
+            "item_id": "item_0e7434916cccc7bec5b6571b",
+            "score": 11.459208005933753
+          },
+          {
+            "item_id": "item_063611b99b90d7081908f036",
+            "score": 4.311077049780201
+          },
+          {
+            "item_id": "item_0ada15e36e71f6a3da6ec49c",
+            "score": 4.311077049780201
+          }
+        ]
+      }
+    ]
+  },
+  "sbert_unfiltered": {
+    "metrics": {
+      "recall@3": 0.6666666666666666,
+      "mrr": 0.5979170312694341,
+      "mrr@3": 0.5833333333333334,
+      "queries": 12,
+      "avg_latency_ms": 8.713
+    },
+    "results": [
+      {
+        "query_id": "query_5178019698da5acefbecc8cb",
+        "query_text": "I misplaced a black outerwear jacket.",
+        "relevant_item_id": "item_aea43a51cd671d67961c283c",
+        "relevant_rank": 2,
+        "latency_ms": 10.567,
+        "top3": [
+          {
+            "item_id": "item_4316463381a72706377be07d",
+            "score": 0.6853257417678833
+          },
+          {
+            "item_id": "item_aea43a51cd671d67961c283c",
+            "score": 0.6853257417678833
+          },
+          {
+            "item_id": "item_04311ae6d80fb2fa73d9a68a",
+            "score": 0.6197901964187622
+          }
+        ]
+      },
+      {
+        "query_id": "query_5d32b3dcac5f4f1a72183807",
+        "query_text": "Looking for my pink small purse.",
+        "relevant_item_id": "item_a64b3861ce331def8da235aa",
+        "relevant_rank": 19,
+        "latency_ms": 9.278,
+        "top3": [
+          {
+            "item_id": "item_0800cfbedfa6482244cc7db0",
+            "score": 0.6258296966552734
+          },
+          {
+            "item_id": "item_452ffeb0a151ff2a2922cc5f",
+            "score": 0.6258296966552734
+          },
+          {
+            "item_id": "item_490df3ef21b6b47efe125a59",
+            "score": 0.6258296966552734
+          }
+        ]
+      },
+      {
+        "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+        "query_text": "Has anyone found a blue rain umbrella?",
+        "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+        "relevant_rank": 1,
+        "latency_ms": 10.129,
+        "top3": [
+          {
+            "item_id": "item_224bd8b9e98f9c170110e238",
+            "score": 0.7073525786399841
+          },
+          {
+            "item_id": "item_8613fbdb2656fdc916acded2",
+            "score": 0.5955842733383179
+          },
+          {
+            "item_id": "item_7ebb34ee494b9a636105c368",
+            "score": 0.5867643356323242
+          }
+        ]
+      },
+      {
+        "query_id": "query_cc81898e6921edf33c2087ce",
+        "query_text": "I misplaced a black wristwatch.",
+        "relevant_item_id": "item_030fa48144bf98566db83f21",
+        "relevant_rank": 1,
+        "latency_ms": 8.081,
+        "top3": [
+          {
+            "item_id": "item_030fa48144bf98566db83f21",
+            "score": 0.6651826500892639
+          },
+          {
+            "item_id": "item_3b43a6be09207f6c0da1bccb",
+            "score": 0.6651826500892639
+          },
+          {
+            "item_id": "item_58729a3b23692019be656f77",
+            "score": 0.6651826500892639
+          }
+        ]
+      },
+      {
+        "query_id": "query_de644ca78fa579844f1ad9a6",
+        "query_text": "Looking for my black drink bottle.",
+        "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+        "relevant_rank": 1,
+        "latency_ms": 7.881,
+        "top3": [
+          {
+            "item_id": "item_123fccea50663f7ee333b1a4",
+            "score": 0.7445627450942993
+          },
+          {
+            "item_id": "item_4900dd3b671a82fbc5619223",
+            "score": 0.7445627450942993
+          },
+          {
+            "item_id": "item_8fd1b71aae61acb50ab42248",
+            "score": 0.7164887189865112
+          }
+        ]
+      },
+      {
+        "query_id": "query_9d1e86f19d69ccac6000c7d2",
+        "query_text": "Has anyone found a black carry bag?",
+        "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+        "relevant_rank": 198,
+        "latency_ms": 7.668,
+        "top3": [
+          {
+            "item_id": "item_2fa1febbc8f0c45fb2863e93",
+            "score": 0.6067202687263489
+          },
+          {
+            "item_id": "item_77e9cbd4b3793d145028231b",
+            "score": 0.5748717784881592
+          },
+          {
+            "item_id": "item_ec8f1b693206ab33036ba84f",
+            "score": 0.5499987602233887
+          }
+        ]
+      },
+      {
+        "query_id": "query_b1019d3faf084f3a84c38692",
+        "query_text": "I misplaced a black food container.",
+        "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+        "relevant_rank": 2,
+        "latency_ms": 8.949,
+        "top3": [
+          {
+            "item_id": "item_6150f4315ae563e7c0db12d6",
+            "score": 0.6158807873725891
+          },
+          {
+            "item_id": "item_0e62e302dc75e8e1de50064c",
+            "score": 0.551628589630127
+          },
+          {
+            "item_id": "item_3838b81e27a47a6573fbc333",
+            "score": 0.5334861278533936
+          }
+        ]
+      },
+      {
+        "query_id": "query_cfb79e6252e772270032e5d7",
+        "query_text": "Looking for my black protective helmet.",
+        "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+        "relevant_rank": 1,
+        "latency_ms": 9.281,
+        "top3": [
+          {
+            "item_id": "item_0ada15e36e71f6a3da6ec49c",
+            "score": 0.7387428283691406
+          },
+          {
+            "item_id": "item_0c1dec51f29c1f49f5c0e690",
+            "score": 0.7387428283691406
+          },
+          {
+            "item_id": "item_1bc9529060cb42af68b32803",
+            "score": 0.7387428283691406
+          }
+        ]
+      },
+      {
+        "query_id": "query_232a60c7dadb516f23ce706f",
+        "query_text": "Has anyone found a red small purse?",
+        "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+        "relevant_rank": 9,
+        "latency_ms": 9.007,
+        "top3": [
+          {
+            "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+            "score": 0.5936112403869629
+          },
+          {
+            "item_id": "item_0ee2fe54e968192b6b6ff523",
+            "score": 0.5611244440078735
+          },
+          {
+            "item_id": "item_a4ac476fa6d5668cff8d9fde",
+            "score": 0.5611244440078735
+          }
+        ]
+      },
+      {
+        "query_id": "query_fb44a3bc35f71663f1d961de",
+        "query_text": "I misplaced a yellow wristwatch.",
+        "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+        "relevant_rank": 1,
+        "latency_ms": 8.78,
+        "top3": [
+          {
+            "item_id": "item_7d44d9ab747b7b56ef72b26f",
+            "score": 0.7034725546836853
+          },
+          {
+            "item_id": "item_663b6ad4d00e2b76eaa49487",
+            "score": 0.5184202194213867
+          },
+          {
+            "item_id": "item_030fa48144bf98566db83f21",
+            "score": 0.5105780363082886
+          }
+        ]
+      },
+      {
+        "query_id": "query_8ae96b8634682a73e10ab331",
+        "query_text": "Looking for my red carry bag.",
+        "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+        "relevant_rank": 161,
+        "latency_ms": 7.388,
+        "top3": [
+          {
+            "item_id": "item_5ffe81094a31b71a899cc633",
+            "score": 0.5750304460525513
+          },
+          {
+            "item_id": "item_d8f2aaccacff9d0abace2772",
+            "score": 0.5606487989425659
+          },
+          {
+            "item_id": "item_ec57f24f61f129d04dbdf865",
+            "score": 0.5606487989425659
+          }
+        ]
+      },
+      {
+        "query_id": "query_ac96aa771971f4cc54c8b688",
+        "query_text": "Has anyone found a red protective helmet?",
+        "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+        "relevant_rank": 1,
+        "latency_ms": 7.541,
+        "top3": [
+          {
+            "item_id": "item_0e7434916cccc7bec5b6571b",
+            "score": 0.6195181608200073
+          },
+          {
+            "item_id": "item_d1cea7ec029dc1984fed437c",
+            "score": 0.5958983302116394
+          },
+          {
+            "item_id": "item_1df2286a5a33976d402b8fc2",
+            "score": 0.5700862407684326
+          }
+        ]
+      }
+    ]
+  },
+  "sbert_filtered": {
+    "max_candidates_50": {
+      "metrics": {
+        "recall@3": 0.75,
+        "mrr": 0.7768518518518519,
+        "mrr@3": 0.75,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 22.317
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 47.12,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_06e97a22efd44add69f46ce3",
+              "score": 0.46208280324935913
+            },
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.44720298051834106
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 19.173,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_557f5ddfa81e36cef8196c4a",
+              "score": 0.44530895352363586
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 22.927,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_09d254a2dfad7e535e9f5e80",
+              "score": 0.2528102993965149
+            },
+            {
+              "item_id": "item_06e24c90a8fb935ebf59dc90",
+              "score": 0.23645228147506714
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 18.214,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.32483163475990295
+            },
+            {
+              "item_id": "item_04c8bfb4b3a198c8e538395b",
+              "score": 0.2817785143852234
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 18.229,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_07fc8448ce1f112d68452016",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 15,
+          "latency_ms": 21.38,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 17.872,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_16bdfc990959bfe3a21a0a8f",
+              "score": 0.494671106338501
+            },
+            {
+              "item_id": "item_ab495fc4255c9d2ec73ac4b1",
+              "score": 0.48568248748779297
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 16.8,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.404636949300766
+            },
+            {
+              "item_id": "item_f252d8f27acb36b15d395d73",
+              "score": 0.3054150342941284
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 5,
+          "latency_ms": 18.537,
+          "top3": [
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.5936112403869629
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.5503641366958618
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 23.51,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_7c78a7c470dcaa20f7b06f68",
+              "score": 0.3828555643558502
+            },
+            {
+              "item_id": "item_00a127b4e04d8942087afa51",
+              "score": 0.2561797499656677
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 18,
+          "latency_ms": 22.0,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 22.042,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_32e50bc5e40a2e517b51cfed",
+              "score": 0.514403760433197
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_100": {
+      "metrics": {
+        "recall@3": 0.75,
+        "mrr": 0.7690280413240566,
+        "mrr@3": 0.75,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 21.796
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 20.729,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_06e97a22efd44add69f46ce3",
+              "score": 0.46208280324935913
+            },
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.44720298051834106
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 20.515,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_557f5ddfa81e36cef8196c4a",
+              "score": 0.44530895352363586
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 22.702,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_0e7da7233135626723b9bcf4",
+              "score": 0.43715184926986694
+            },
+            {
+              "item_id": "item_168dc81a5fc2719af0675070",
+              "score": 0.3040870130062103
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 22.575,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.32483163475990295
+            },
+            {
+              "item_id": "item_15f6f4ca7cbcb939a5dd095b",
+              "score": 0.28278350830078125
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 18.224,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_07fc8448ce1f112d68452016",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 31,
+          "latency_ms": 20.315,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 22.272,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_16bdfc990959bfe3a21a0a8f",
+              "score": 0.494671106338501
+            },
+            {
+              "item_id": "item_ab495fc4255c9d2ec73ac4b1",
+              "score": 0.48568248748779297
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 24.284,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_2b4f991e0d9c7cc64fbb9a8c",
+              "score": 0.534272313117981
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.404636949300766
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 6,
+          "latency_ms": 23.375,
+          "top3": [
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.5936112403869629
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.5503641366958618
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 22.336,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_7c78a7c470dcaa20f7b06f68",
+              "score": 0.3828555643558502
+            },
+            {
+              "item_id": "item_15f6f4ca7cbcb939a5dd095b",
+              "score": 0.28658759593963623
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 34,
+          "latency_ms": 21.923,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 22.3,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_32e50bc5e40a2e517b51cfed",
+              "score": 0.514403760433197
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_200": {
+      "metrics": {
+        "recall@3": 0.75,
+        "mrr": 0.7231150793650793,
+        "mrr@3": 0.7083333333333334,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 21.076
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 2,
+          "latency_ms": 22.084,
+          "top3": [
+            {
+              "item_id": "item_4316463381a72706377be07d",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_2d8361e27484e244063a7a99",
+              "score": 0.5166630148887634
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 23.763,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.4468054473400116
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 22.819,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_2a31cf6aab1e94674de486dd",
+              "score": 0.5458700656890869
+            },
+            {
+              "item_id": "item_0e7da7233135626723b9bcf4",
+              "score": 0.43715184926986694
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 22.033,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_4316463381a72706377be07d",
+              "score": 0.36516714096069336
+            },
+            {
+              "item_id": "item_3a55826ba90b2040a41f5e2d",
+              "score": 0.3440272808074951
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 23.227,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_581ce730d837b809b6c92b8d",
+              "score": 0.7070138454437256
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 60,
+          "latency_ms": 17.919,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 17.725,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_16bdfc990959bfe3a21a0a8f",
+              "score": 0.494671106338501
+            },
+            {
+              "item_id": "item_ab495fc4255c9d2ec73ac4b1",
+              "score": 0.48568248748779297
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 18.127,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_063611b99b90d7081908f036",
+              "score": 0.5751258134841919
+            },
+            {
+              "item_id": "item_2b4f991e0d9c7cc64fbb9a8c",
+              "score": 0.534272313117981
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 7,
+          "latency_ms": 16.911,
+          "top3": [
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.5936112403869629
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.5503641366958618
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 22.472,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_7c78a7c470dcaa20f7b06f68",
+              "score": 0.3828555643558502
+            },
+            {
+              "item_id": "item_324f89a4726f88e37200fd5e",
+              "score": 0.3382800817489624
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 56,
+          "latency_ms": 22.989,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 22.838,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_500": {
+      "metrics": {
+        "recall@3": 0.75,
+        "mrr": 0.718835411859053,
+        "mrr@3": 0.7083333333333334,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 21.47
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 2,
+          "latency_ms": 20.281,
+          "top3": [
+            {
+              "item_id": "item_4316463381a72706377be07d",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_4d74c7a9e9e601b03087c39c",
+              "score": 0.6197901964187622
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 20.286,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_a23b828c1b0b2010ffd66197",
+              "score": 0.5130613446235657
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 24.716,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_2a31cf6aab1e94674de486dd",
+              "score": 0.5458700656890869
+            },
+            {
+              "item_id": "item_49652fd01c182c39f6ba1529",
+              "score": 0.4878668785095215
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 22.594,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_663b6ad4d00e2b76eaa49487",
+              "score": 0.5267645120620728
+            },
+            {
+              "item_id": "item_b5f7ff749ce2565215f29938",
+              "score": 0.41704726219177246
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 22.641,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_581ce730d837b809b6c92b8d",
+              "score": 0.7070138454437256
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 146,
+          "latency_ms": 23.048,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_77e9cbd4b3793d145028231b",
+              "score": 0.5748717784881592
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 23.773,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_16bdfc990959bfe3a21a0a8f",
+              "score": 0.494671106338501
+            },
+            {
+              "item_id": "item_4323ca96d3c225b819136d48",
+              "score": 0.48568248748779297
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 20.694,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_063611b99b90d7081908f036",
+              "score": 0.5751258134841919
+            },
+            {
+              "item_id": "item_2b4f991e0d9c7cc64fbb9a8c",
+              "score": 0.534272313117981
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 9,
+          "latency_ms": 18.616,
+          "top3": [
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.5936112403869629
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_a4ac476fa6d5668cff8d9fde",
+              "score": 0.5611244440078735
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 19.327,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_663b6ad4d00e2b76eaa49487",
+              "score": 0.5184202194213867
+            },
+            {
+              "item_id": "item_b5f7ff749ce2565215f29938",
+              "score": 0.41677165031433105
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 124,
+          "latency_ms": 18.875,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 22.786,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        }
+      ]
+    }
+  },
+  "sbert_metadata_only_filtered": {
+    "max_candidates_50": {
+      "metrics": {
+        "recall@3": 0.8333333333333334,
+        "mrr": 0.8174603174603176,
+        "mrr@3": 0.7916666666666666,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 10.101
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 12.991,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_4ee923655cb7642af869ceb9",
+              "score": 0.6197901964187622
+            },
+            {
+              "item_id": "item_8e9f715ece30b7c0b47e0df1",
+              "score": 0.6197901964187622
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 12.139,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_b5e8c50061ea9463290949dd",
+              "score": 0.42113304138183594
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 12.508,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_af9b8c6e058fe4f9689642dd",
+              "score": 0.5609744787216187
+            },
+            {
+              "item_id": "item_c9c5e639cb13da41e548e158",
+              "score": 0.3935825228691101
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 8.868,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.4060422480106354
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.4060422480106354
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 9.95,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_9775401c3d92a6f53674553b",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 6,
+          "latency_ms": 9.928,
+          "top3": [
+            {
+              "item_id": "item_5d1889cbb44982f7484f3d0b",
+              "score": 0.4944835901260376
+            },
+            {
+              "item_id": "item_5463fedc2fe870894b33c1ed",
+              "score": 0.4944835305213928
+            },
+            {
+              "item_id": "item_576d62477c05a0f45a376c4a",
+              "score": 0.4944835305213928
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 8.609,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_d1a83f2cf8a9d78942e7a058",
+              "score": 0.4953981339931488
+            },
+            {
+              "item_id": "item_16bdfc990959bfe3a21a0a8f",
+              "score": 0.494671106338501
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 8.736,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_c26e230c693b065c2fd0eaf7",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_3e1aad252231ae80b2823f5a",
+              "score": 0.404636949300766
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 2,
+          "latency_ms": 9.041,
+          "top3": [
+            {
+              "item_id": "item_ea2a2a4be57c77ca25242e00",
+              "score": 0.5503641366958618
+            },
+            {
+              "item_id": "item_ea53a1c58c491513b07f60ae",
+              "score": 0.5336938500404358
+            },
+            {
+              "item_id": "item_210410286bbf73ac2f8bccea",
+              "score": 0.5076103210449219
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 9.266,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_7c78a7c470dcaa20f7b06f68",
+              "score": 0.3828555643558502
+            },
+            {
+              "item_id": "item_1df2286a5a33976d402b8fc2",
+              "score": 0.28356629610061646
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 7,
+          "latency_ms": 7.567,
+          "top3": [
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_50afd78ce00b2339f10cc235",
+              "score": 0.5606486797332764
+            },
+            {
+              "item_id": "item_260d6669ee9742ae02e13833",
+              "score": 0.5421723127365112
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 11.606,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_766059ba59b1259358062d45",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 50,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_100": {
+      "metrics": {
+        "recall@3": 0.8333333333333334,
+        "mrr": 0.8061868686868686,
+        "mrr@3": 0.7916666666666666,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 10.491
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 13.615,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_4ee923655cb7642af869ceb9",
+              "score": 0.6197901964187622
+            },
+            {
+              "item_id": "item_8e9f715ece30b7c0b47e0df1",
+              "score": 0.6197901964187622
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 1,
+          "latency_ms": 9.772,
+          "top3": [
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            },
+            {
+              "item_id": "item_13cb9cace806e55845d08822",
+              "score": 0.5488896369934082
+            },
+            {
+              "item_id": "item_557f5ddfa81e36cef8196c4a",
+              "score": 0.44530895352363586
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 9.131,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_acc7c5e2fb616fbe84207cc2",
+              "score": 0.5730299353599548
+            },
+            {
+              "item_id": "item_af9b8c6e058fe4f9689642dd",
+              "score": 0.5609744787216187
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 9.085,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.4060422480106354
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.4060422480106354
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 9.329,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_37c7f5af60ba8cca558c21d6",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 11,
+          "latency_ms": 9.002,
+          "top3": [
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            },
+            {
+              "item_id": "item_5d1889cbb44982f7484f3d0b",
+              "score": 0.4944835901260376
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 9.531,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_1428725d7604d2f358df9839",
+              "score": 0.4981108605861664
+            },
+            {
+              "item_id": "item_d1a83f2cf8a9d78942e7a058",
+              "score": 0.4953981339931488
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 9.639,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_b72afed5def95a8698228e5e",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_c26e230c693b065c2fd0eaf7",
+              "score": 0.7387428283691406
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 2,
+          "latency_ms": 9.215,
+          "top3": [
+            {
+              "item_id": "item_ea2a2a4be57c77ca25242e00",
+              "score": 0.5503641366958618
+            },
+            {
+              "item_id": "item_ea53a1c58c491513b07f60ae",
+              "score": 0.5336938500404358
+            },
+            {
+              "item_id": "item_210410286bbf73ac2f8bccea",
+              "score": 0.5076103210449219
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 10.221,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.5105780363082886
+            },
+            {
+              "item_id": "item_3b43a6be09207f6c0da1bccb",
+              "score": 0.5105780363082886
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 12,
+          "latency_ms": 13.199,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 14.157,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_38708dfb9abbac5ea9c326a9",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 100,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_200": {
+      "metrics": {
+        "recall@3": 0.75,
+        "mrr": 0.7229166666666668,
+        "mrr@3": 0.6944444444444445,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 11.777
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 11.95,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_04311ae6d80fb2fa73d9a68a",
+              "score": 0.6197901964187622
+            },
+            {
+              "item_id": "item_0c90a91024ce95978a39afa5",
+              "score": 0.6197901964187622
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 3,
+          "latency_ms": 12.021,
+          "top3": [
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.6258296966552734
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5924900770187378
+            },
+            {
+              "item_id": "item_a64b3861ce331def8da235aa",
+              "score": 0.5556992888450623
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 11.544,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_acc7c5e2fb616fbe84207cc2",
+              "score": 0.5730299353599548
+            },
+            {
+              "item_id": "item_05457801d571bfdc69517aed",
+              "score": 0.5609744787216187
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 12.249,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.4060422480106354
+            },
+            {
+              "item_id": "item_0c1dec51f29c1f49f5c0e690",
+              "score": 0.4060422480106354
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 11.888,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_07fc8448ce1f112d68452016",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 24,
+          "latency_ms": 11.078,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 11.539,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_1428725d7604d2f358df9839",
+              "score": 0.4981108605861664
+            },
+            {
+              "item_id": "item_d1a83f2cf8a9d78942e7a058",
+              "score": 0.4953981339931488
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 11.899,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_0c1dec51f29c1f49f5c0e690",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_b72afed5def95a8698228e5e",
+              "score": 0.7387428283691406
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 4,
+          "latency_ms": 11.604,
+          "top3": [
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.5503641366958618
+            },
+            {
+              "item_id": "item_ea2a2a4be57c77ca25242e00",
+              "score": 0.5503641366958618
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 11.743,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.5105780363082886
+            },
+            {
+              "item_id": "item_3b43a6be09207f6c0da1bccb",
+              "score": 0.5105780363082886
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 20,
+          "latency_ms": 11.402,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 12.404,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.5423659086227417
+            },
+            {
+              "item_id": "item_0c1dec51f29c1f49f5c0e690",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 200,
+          "in_shortlist": true
+        }
+      ]
+    },
+    "max_candidates_500": {
+      "metrics": {
+        "recall@3": 0.6666666666666666,
+        "mrr": 0.7033839212469237,
+        "mrr@3": 0.6666666666666666,
+        "queries": 12,
+        "filter_recall": 1.0,
+        "avg_latency_ms": 12.581
+      },
+      "results": [
+        {
+          "query_id": "query_5178019698da5acefbecc8cb",
+          "query_text": "I misplaced a black outerwear jacket.",
+          "relevant_item_id": "item_aea43a51cd671d67961c283c",
+          "relevant_rank": 1,
+          "latency_ms": 12.626,
+          "top3": [
+            {
+              "item_id": "item_aea43a51cd671d67961c283c",
+              "score": 0.6853257417678833
+            },
+            {
+              "item_id": "item_04311ae6d80fb2fa73d9a68a",
+              "score": 0.6197901964187622
+            },
+            {
+              "item_id": "item_0c90a91024ce95978a39afa5",
+              "score": 0.6197901964187622
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_5d32b3dcac5f4f1a72183807",
+          "query_text": "Looking for my pink small purse.",
+          "relevant_item_id": "item_a64b3861ce331def8da235aa",
+          "relevant_rank": 5,
+          "latency_ms": 12.06,
+          "top3": [
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.6258296966552734
+            },
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.6053838729858398
+            },
+            {
+              "item_id": "item_210410286bbf73ac2f8bccea",
+              "score": 0.5957590341567993
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_f88b65ce77e8cc72e8dd95fa",
+          "query_text": "Has anyone found a blue rain umbrella?",
+          "relevant_item_id": "item_224bd8b9e98f9c170110e238",
+          "relevant_rank": 1,
+          "latency_ms": 12.374,
+          "top3": [
+            {
+              "item_id": "item_224bd8b9e98f9c170110e238",
+              "score": 0.7073525786399841
+            },
+            {
+              "item_id": "item_acc7c5e2fb616fbe84207cc2",
+              "score": 0.5730299353599548
+            },
+            {
+              "item_id": "item_05457801d571bfdc69517aed",
+              "score": 0.5609744787216187
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cc81898e6921edf33c2087ce",
+          "query_text": "I misplaced a black wristwatch.",
+          "relevant_item_id": "item_030fa48144bf98566db83f21",
+          "relevant_rank": 1,
+          "latency_ms": 12.715,
+          "top3": [
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.6651826500892639
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.4060422480106354
+            },
+            {
+              "item_id": "item_0c1dec51f29c1f49f5c0e690",
+              "score": 0.4060422480106354
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_de644ca78fa579844f1ad9a6",
+          "query_text": "Looking for my black drink bottle.",
+          "relevant_item_id": "item_123fccea50663f7ee333b1a4",
+          "relevant_rank": 1,
+          "latency_ms": 13.121,
+          "top3": [
+            {
+              "item_id": "item_123fccea50663f7ee333b1a4",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_4900dd3b671a82fbc5619223",
+              "score": 0.7445627450942993
+            },
+            {
+              "item_id": "item_07fc8448ce1f112d68452016",
+              "score": 0.5562008619308472
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_9d1e86f19d69ccac6000c7d2",
+          "query_text": "Has anyone found a black carry bag?",
+          "relevant_item_id": "item_04c8bfb4b3a198c8e538395b",
+          "relevant_rank": 53,
+          "latency_ms": 12.528,
+          "top3": [
+            {
+              "item_id": "item_2fa1febbc8f0c45fb2863e93",
+              "score": 0.6067202687263489
+            },
+            {
+              "item_id": "item_ec8f1b693206ab33036ba84f",
+              "score": 0.5499987602233887
+            },
+            {
+              "item_id": "item_d3ca333ba0aad9b4195968f0",
+              "score": 0.5347412824630737
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_b1019d3faf084f3a84c38692",
+          "query_text": "I misplaced a black food container.",
+          "relevant_item_id": "item_0e62e302dc75e8e1de50064c",
+          "relevant_rank": 1,
+          "latency_ms": 12.174,
+          "top3": [
+            {
+              "item_id": "item_0e62e302dc75e8e1de50064c",
+              "score": 0.551628589630127
+            },
+            {
+              "item_id": "item_1a8f0ea5f9247c394026d770",
+              "score": 0.5201990008354187
+            },
+            {
+              "item_id": "item_1428725d7604d2f358df9839",
+              "score": 0.4981108605861664
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_cfb79e6252e772270032e5d7",
+          "query_text": "Looking for my black protective helmet.",
+          "relevant_item_id": "item_0ada15e36e71f6a3da6ec49c",
+          "relevant_rank": 1,
+          "latency_ms": 12.441,
+          "top3": [
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_0c1dec51f29c1f49f5c0e690",
+              "score": 0.7387428283691406
+            },
+            {
+              "item_id": "item_1bc9529060cb42af68b32803",
+              "score": 0.7387428283691406
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_232a60c7dadb516f23ce706f",
+          "query_text": "Has anyone found a red small purse?",
+          "relevant_item_id": "item_ea53a1c58c491513b07f60ae",
+          "relevant_rank": 5,
+          "latency_ms": 12.919,
+          "top3": [
+            {
+              "item_id": "item_1bd634b3dc8cf03ea34a61d5",
+              "score": 0.5936112403869629
+            },
+            {
+              "item_id": "item_0ee2fe54e968192b6b6ff523",
+              "score": 0.5611244440078735
+            },
+            {
+              "item_id": "item_0800cfbedfa6482244cc7db0",
+              "score": 0.5503641366958618
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_fb44a3bc35f71663f1d961de",
+          "query_text": "I misplaced a yellow wristwatch.",
+          "relevant_item_id": "item_7d44d9ab747b7b56ef72b26f",
+          "relevant_rank": 1,
+          "latency_ms": 12.662,
+          "top3": [
+            {
+              "item_id": "item_7d44d9ab747b7b56ef72b26f",
+              "score": 0.7034725546836853
+            },
+            {
+              "item_id": "item_030fa48144bf98566db83f21",
+              "score": 0.5105780363082886
+            },
+            {
+              "item_id": "item_3b43a6be09207f6c0da1bccb",
+              "score": 0.5105780363082886
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_8ae96b8634682a73e10ab331",
+          "query_text": "Looking for my red carry bag.",
+          "relevant_item_id": "item_3fc8d041d253cb92757cdf91",
+          "relevant_rank": 46,
+          "latency_ms": 12.401,
+          "top3": [
+            {
+              "item_id": "item_5ffe81094a31b71a899cc633",
+              "score": 0.5750304460525513
+            },
+            {
+              "item_id": "item_d8f2aaccacff9d0abace2772",
+              "score": 0.5606487989425659
+            },
+            {
+              "item_id": "item_00f85a629798766e079a2242",
+              "score": 0.5606486797332764
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        },
+        {
+          "query_id": "query_ac96aa771971f4cc54c8b688",
+          "query_text": "Has anyone found a red protective helmet?",
+          "relevant_item_id": "item_0e7434916cccc7bec5b6571b",
+          "relevant_rank": 1,
+          "latency_ms": 12.954,
+          "top3": [
+            {
+              "item_id": "item_0e7434916cccc7bec5b6571b",
+              "score": 0.6195181608200073
+            },
+            {
+              "item_id": "item_1df2286a5a33976d402b8fc2",
+              "score": 0.5700862407684326
+            },
+            {
+              "item_id": "item_0ada15e36e71f6a3da6ec49c",
+              "score": 0.5423659086227417
+            }
+          ],
+          "shortlist_size": 500,
+          "in_shortlist": true
+        }
+      ]
+    }
+  }
+}
