@@ -1,0 +1,4531 @@
+{
+  "split": "dev",
+  "positive_queries": 12,
+  "proxy_negative_queries": 12,
+  "num_configurations": 441,
+  "max_proxy_false_positive_rate": 0.25,
+  "best_configuration": {
+    "semantic_weight": 0.75,
+    "abstention_threshold": 0.6,
+    "recall@3": 0.8333333333333334,
+    "mrr@3": 0.8333333333333334,
+    "incorrect_return_rate": 0.0,
+    "positive_abstention_rate": 0.16666666666666666,
+    "proxy_false_positive_rate": 0.08333333333333333,
+    "proxy_negative_rejection_rate": 0.9166666666666666
+  },
+  "top_feasible_configurations": [
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    }
+  ],
+  "all_configurations": [
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.55,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.55,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.55,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.55,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5833333333333334,
+      "proxy_negative_rejection_rate": 0.41666666666666663
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.5,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.5,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.5,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.5,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.8333333333333334,
+      "proxy_negative_rejection_rate": 0.16666666666666663
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.45,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.45,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.05,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.1,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.15,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.2,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.25,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.3,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.35,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.4,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.05,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.1,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.15,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.2,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.25,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.3,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.35,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.4,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.05,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.1,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.15,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.2,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.25,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.3,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.35,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.4,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.45,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.0,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.05,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.1,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.15,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.2,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.25,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.3,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.35,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.4,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.45,
+      "recall@3": 1.0,
+      "mrr@3": 0.9583333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5,
+      "proxy_negative_rejection_rate": 0.5
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5833333333333334,
+      "proxy_negative_rejection_rate": 0.41666666666666663
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5833333333333334,
+      "proxy_negative_rejection_rate": 0.41666666666666663
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.8333333333333334,
+      "proxy_negative_rejection_rate": 0.16666666666666663
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.9166666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.875,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.9166666666666666,
+      "mrr@3": 0.8194444444444443,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.8333333333333334,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7916666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.8333333333333334,
+      "mrr@3": 0.7777777777777777,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.25,
+      "proxy_negative_rejection_rate": 0.75
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.3333333333333333,
+      "proxy_negative_rejection_rate": 0.6666666666666667
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.4166666666666667,
+      "proxy_negative_rejection_rate": 0.5833333333333333
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.5833333333333334,
+      "proxy_negative_rejection_rate": 0.41666666666666663
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.5833333333333334,
+      "proxy_negative_rejection_rate": 0.41666666666666663
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.8333333333333334,
+      "proxy_negative_rejection_rate": 0.16666666666666663
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.8333333333333334,
+      "proxy_negative_rejection_rate": 0.16666666666666663
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.9166666666666666,
+      "proxy_negative_rejection_rate": 0.08333333333333337
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.75,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.75,
+      "mrr@3": 0.7083333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.6666666666666666,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.25,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.6666666666666666,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.16666666666666666,
+      "proxy_false_positive_rate": 0.3333333333333333,
+      "proxy_negative_rejection_rate": 0.6666666666666667
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.625,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.25,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 0.8333333333333334,
+      "proxy_negative_rejection_rate": 0.16666666666666663
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5416666666666666,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.0,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.05,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.1,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.15,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.2,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.25,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.3,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.35,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.4,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.45,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.5,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.55,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.6666666666666666,
+      "mrr@3": 0.5277777777777778,
+      "incorrect_return_rate": 0.3333333333333333,
+      "positive_abstention_rate": 0.0,
+      "proxy_false_positive_rate": 1.0,
+      "proxy_negative_rejection_rate": 0.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.4166666666666667,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.4166666666666667,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.4166666666666667,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.3333333333333333,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.3333333333333333,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.6,
+      "recall@3": 0.5833333333333334,
+      "mrr@3": 0.5833333333333334,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.3333333333333333,
+      "proxy_false_positive_rate": 0.16666666666666666,
+      "proxy_negative_rejection_rate": 0.8333333333333334
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.65,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.4166666666666667,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.4166666666666667,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.5,
+      "incorrect_return_rate": 0.16666666666666666,
+      "positive_abstention_rate": 0.3333333333333333,
+      "proxy_false_positive_rate": 0.3333333333333333,
+      "proxy_negative_rejection_rate": 0.6666666666666667
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.4583333333333333,
+      "incorrect_return_rate": 0.4166666666666667,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.5,
+      "mrr@3": 0.4583333333333333,
+      "incorrect_return_rate": 0.4166666666666667,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.75,
+      "proxy_negative_rejection_rate": 0.25
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.5833333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.08333333333333333,
+      "positive_abstention_rate": 0.5,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.4166666666666667,
+      "mrr@3": 0.4166666666666667,
+      "incorrect_return_rate": 0.5,
+      "positive_abstention_rate": 0.08333333333333333,
+      "proxy_false_positive_rate": 0.6666666666666666,
+      "proxy_negative_rejection_rate": 0.33333333333333337
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.3333333333333333,
+      "mrr@3": 0.3333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.6666666666666666,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.0,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.25,
+      "mrr@3": 0.25,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.75,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.7,
+      "recall@3": 0.16666666666666666,
+      "mrr@3": 0.16666666666666666,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.8333333333333334,
+      "proxy_false_positive_rate": 0.08333333333333333,
+      "proxy_negative_rejection_rate": 0.9166666666666666
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.08333333333333333,
+      "mrr@3": 0.08333333333333333,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 0.9166666666666666,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.75,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 1.0,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.95,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.9,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.85,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.8,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.8,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.75,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.7,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.65,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.85,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.6,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.55,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.5,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.45,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.9,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.4,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.35,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.3,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.25,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 0.95,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.2,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.15,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.1,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    },
+    {
+      "semantic_weight": 0.05,
+      "abstention_threshold": 1.0,
+      "recall@3": 0.0,
+      "mrr@3": 0.0,
+      "incorrect_return_rate": 0.0,
+      "positive_abstention_rate": 1.0,
+      "proxy_false_positive_rate": 0.0,
+      "proxy_negative_rejection_rate": 1.0
+    }
+  ]
+}
