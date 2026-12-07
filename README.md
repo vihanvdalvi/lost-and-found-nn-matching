@@ -35,5 +35,7 @@ System Run Pipeline: P2 -> P4 -> P3 -> P1
 
 ## Setup and notes
 
+* [P1: Final ranking and evaluation](P1/README.md) — Rob's weighted reranking, abstention thresholding, and held-out test results.
 * [P2: Classifier and BM25](P2/README_P2.md) — how to run Parith's part, results, and how it connects to the pipeline.
+* [P3: Semantic matcher and pipeline integration](P3/README_P3.md) — Vihan's Sentence-BERT matcher, end-to-end pipeline, and dev comparison.
 * [P4: Data preparation and candidate filter](P4/README_P4.md) — Philip's data setup and filtering notes.
